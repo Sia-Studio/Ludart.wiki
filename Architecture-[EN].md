@@ -2,9 +2,9 @@
 
 ## General
 
-- Modular tree system (parents->children).
-- Each module is completely independent. If one is not present, this is not a problem.
-- Modules communicate via "packets".
+- Modular system by tree (parents->children).
+- Each module is completely independent. If one of them is not present, this is not a problem.
+- Modules communicate via "packets" (no network packets).
 - Each module can be on a separate thread.
 
 ![Capture d'écran 2023-09-18 140540](https://github.com/OnsieaStudio/Ludart/assets/30376290/40665457-a225-49cd-ace3-ffde887ecee6)
@@ -18,10 +18,10 @@ There are three ways to make a module detectable:
 
 ## Security
 
-This modular system has a whole bunch of advantages, including for the final game in particular by making it moddable BUT this also brings security problems.
+This modular system has a whole bunch of advantages, including for the final game in by making it moddable BUT this also brings security problems.
 - Allowing any module to load others OR allow anyone to add lines of code in any module can be a vulnerability.
 
-Security and controls will therefore be put in place.
-In the end we will be able to generate a jar file that does not include the module system as such. A central class directly loading all hard modules, not allowing more, less or others to be loaded will be created. This will also allow final optimization, since the module system, increasing the level of abstraction and the quantity of code and objects can cause small drops in performance. 
+Some securities and controls will therefore be put in place.
+In the end we will be able to generate a jar file that does not include the module system as such with a central class directly loading all modules in hard, not allowing to load less or more or others. This will also allow final optimization, since the module system, increasing the level of abstraction and the quantity of code and objects can cause small drops in performance. 
 
-Although this solves the problem, it removes the possibility of modding via this route, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod running code remains dangerous, no matter what you do.
+Although this solves the problem, it removes the possibility of modding game via this route, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod running code remains dangerous, no matter what you do.
