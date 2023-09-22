@@ -26,4 +26,4 @@ In the end we will be able to generate a jar file that does not include the modu
 
 The modules processor allows you to add a module only at compilation.
 
-Although this solves the problem, it removes the possibility of modding game via this way and wanting to leave the choice to the developer between adding at compile time and on the heap during execution, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod running code remains dangerous, no matter what you do.
+Although this solves the problem, it removes the possibility of modding game via this way and I want to leave the choice to the developer between adding at compile time and on the heap during execution, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod who can running code remains dangerous, no matter what you do.
