@@ -24,4 +24,6 @@ This modular system has a whole bunch of advantages, including for the final gam
 Some securities and controls will therefore be put in place.
 In the end we will be able to generate a jar file that does not include the module system as such with a central class directly loading all modules in hard, not allowing to load less or more or others. This will also allow final optimization, since the module system, increasing the level of abstraction and the quantity of code and objects can cause small drops in performance. 
 
-Although this solves the problem, it removes the possibility of modding game via this route, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod running code remains dangerous, no matter what you do.
+The modules processor allows you to add a module only at compilation.
+
+Although this solves the problem, it removes the possibility of modding game via this way and wanting to leave the choice to the developer between adding at compile time and on the heap during execution, so the long term goal will be to find a way to make all games moddable via this route whilst remaining secure. Obviously in all cases, downloading a third-party mod running code remains dangerous, no matter what you do.
